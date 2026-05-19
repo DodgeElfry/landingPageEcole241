@@ -1,0 +1,54 @@
+/* =========================================
+   VARIABLES CSS — CHARTE GRAPHIQUE ÉCOLE 241
+========================================= */
+
+:root {
+  /* =========================
+     COULEURS
+  ========================= */
+  --color-primary: #000000;
+  --color-background: #ffffff;
+  --color-light-gray: #f5f5f5;
+  --color-text-secondary: #555555;
+  --color-border: #dddddd;
+
+  /* =========================
+     TYPOGRAPHIE
+  ========================= */
+  --font-title-size: 28px;
+  --font-subtitle-size: 16px;
+  --font-card-size: 14px;
+  --font-description-size: 12px;
+  --font-footer-title-size: 20px;
+
+  --font-weight-bold: 700;
+  --font-weight-medium: 500;
+  --font-weight-regular: 400;
+
+  /* =========================
+     MISE EN PAGE
+  ========================= */
+  --layout-width: 1440px;
+  --grid-columns: 12;
+  --grid-gutter: 20px;
+  --section-spacing: 80px;
+
+  /* =========================
+     BOUTON PRINCIPAL
+  ========================= */
+  --button-width: 260px;
+  --button-height: 52px;
+
+  --button-bg: #000000;
+  --button-text-color: #ffffff;
+
+  --button-radius: 6px;
+
+  /* =========================
+     CARTES
+  ========================= */
+  --card-bg: #f5f5f5;
+  --card-radius: 8px;
+  --card-padding: 20px;
+  --card-gap: 8px;
+}
