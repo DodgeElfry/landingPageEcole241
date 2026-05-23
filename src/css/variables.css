@@ -1,3 +1,5 @@
+@import url("https://fonts.googleapis.com/css2?family=Betania+Patmos+In&family=Courgette&family=Dancing+Script:wght@400..700&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Lobster+Two:ital,wght@0,400;0,700;1,400;1,700&family=Roboto:ital,wght@0,100..900;1,100..900&family=Satisfy&display=swap");
+
 /* =========================================
    VARIABLES CSS — CHARTE GRAPHIQUE ÉCOLE 241
 ========================================= */
@@ -15,6 +17,8 @@
   /* =========================
      TYPOGRAPHIE
   ========================= */
+  font-family: "Roboto", sans-serif;
+
   --font-title-size: 28px;
   --font-subtitle-size: 16px;
   --font-card-size: 14px;
