@@ -1,0 +1,319 @@
+@import url(./reset.css);
+@import url(./variables.css);
+
+/* ========================================
+                    GLOBAL
+======================================== */
+nav,
+main,
+.footer-container {
+  max-width: var(--layout-width);
+  margin: auto;
+}
+section {
+  display: grid;
+  justify-items: center;
+  gap: 20px;
+}
+.section-title {
+  font-size: var(--font-title-size);
+  font-weight: var(--font-weight-bold);
+}
+.section-subtitle {
+  text-align: center;
+  font-size: var(--font-subtitle-size);
+  color: var(--color-text-secondary);
+  font-weight: var(--font-weight-regular);
+}
+/* ========================================
+                    HEADER
+======================================== */
+header {
+  height: fit-content;
+  padding: 15px 0;
+  border-bottom: 1px solid var(--color-border);
+}
+nav {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--grid-gutter);
+}
+.logo {
+  text-wrap: nowrap;
+}
+.nav-links {
+  display: flex;
+  gap: var(--grid-gutter);
+  color: var(--color-text-secondary);
+  font-weight: bold;
+}
+.nav-link {
+  padding: 10px 0;
+  position: relative;
+  display: inline-block;
+}
+.home::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  transform: translateX(-50%);
+  width: 50%;
+  height: 3px;
+  background-color: var(--color-text-secondary);
+}
+#menu-button {
+  display: none;
+}
+/* ========================================
+                    MAIN
+======================================== */
+main {
+  margin-top: var(--grid-gutter);
+  display: grid;
+  gap: var(--section-spacing);
+}
+/* ----------------------------------------
+                    Hero
+------------------------------------------ */
+.hero {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-items: center;
+}
+.text-presentation {
+  display: grid;
+  gap: 30px;
+}
+.hero-title {
+  font-size: clamp(2rem, 3.2vw, 3.2em);
+  font-weight: var(--font-weight-bold);
+  text-transform: uppercase;
+}
+.hero-subtitle {
+  font-size: clamp(1em, 1.5vw, 1.5em);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text-secondary);
+}
+#hero-img {
+  width: 100%;
+  min-width: 320px;
+  height: auto;
+  display: flex;
+  justify-self: flex-end;
+}
+.hero-buttons {
+  display: flex;
+  gap: var(--grid-gutter);
+}
+.btn-go-to {
+  width: fit-content;
+  height: var(--button-height);
+  padding: 0 40px;
+  background-color: var(--color-background);
+  border: 2px solid var(--color-primary);
+  border-radius: var(--button-radius);
+  font-size: var(--font-card-size);
+  font-weight: var(--font-weight-medium);
+}
+.btn-apply {
+  background-color: var(--button-bg);
+  color: var(--button-text-color);
+}
+/* ----------------------------------------
+                    Stats
+------------------------------------------ */
+.stats-section {
+  height: fit-content;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  background-color: var(--color-light-gray);
+}
+.one-stat {
+  width: 100%;
+  padding: 4rem 0;
+  text-align: center;
+  display: grid;
+  gap: var(--card-gap);
+}
+.stats {
+  font-size: var(--font-title-size);
+  font-weight: var(--font-weight-bold);
+}
+.stats-subtitle {
+  color: var(--color-text-secondary);
+  font-size: var(--font-card-size);
+  font-weight: var(--font-weight-medium);
+}
+#students-nb,
+#promotion-nb,
+#congrats-stat {
+  border-right: 1px solid var(--color-border);
+}
+/* ----------------------------------------
+                    formations
+------------------------------------------ */
+.formations {
+  display: grid;
+}
+.block-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: var(--card-gap);
+  justify-content: space-between;
+}
+.formation-block {
+  padding: 4rem 0;
+  text-align: center;
+  font-weight: var(--font-weight-bold);
+  background-color: var(--card-bg);
+  border-radius: var(--card-radius);
+}
+/* ----------------------------------------
+                    Projects
+------------------------------------------ */
+.card-container {
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--card-gap);
+  justify-content: space-between;
+}
+.project-card {
+  display: grid;
+  justify-items: center;
+  background-color: var(--card-bg);
+  border-radius: var(--card-radius);
+  padding: var(--card-padding);
+  gap: var(--card-gap);
+}
+.project-img {
+  height: clamp(3em, 7vw, 7em);
+  aspect-ratio: 30 / 9;
+  background-color: var(--color-border);
+}
+.text-card {
+  font-size: var(--font-card-size);
+  font-weight: medium;
+}
+.project-detail {
+  font-size: var(--font-description-size);
+  color: var(--color-text-secondary);
+}
+/* ----------------------------------------
+                    witness
+------------------------------------------ */
+.witness-card {
+  width: fit-content;
+  padding: var(--card-padding);
+  background-color: var(--color-border);
+  display: flex;
+  flex-direction: column;
+  gap: var(--grid-gutter);
+}
+.one-witness {
+  color: var(--color-text-secondary);
+}
+.witness-source {
+  align-self: flex-end;
+}
+/* ----------------------------------------
+                    Apply
+------------------------------------------ */
+.apply {
+  padding: var(--grid-gutter);
+  height: fit-content;
+}
+#long-btn-apply {
+  width: var(--button-width);
+  height: var(--button-height);
+  background-color: var(--button-bg);
+  color: var(--button-text-color);
+  border-radius: var(--button-radius);
+}
+/* ====================================
+                FOOTER
+==================================== */
+footer {
+  background-color: var(--card-bg);
+}
+.footer-container {
+  padding: 20px 0;
+  display: grid;
+  gap: var(--grid-gutter);
+  text-align: center;
+}
+.logo {
+  font-size: var(--font-footer-title-size);
+  font-weight: bold;
+}
+.adress {
+  width: fit-content;
+  display: flex;
+  flex-direction: column;
+  align-self: center;
+  justify-self: center;
+  padding: 20px;
+  gap: 20px;
+  color: var(--color-text-secondary);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
+}
+
+@media (width <= 1440px) {
+  nav,
+  main,
+  footer {
+    padding: 0 20px;
+  }
+}
+
+@media (width < 956px) {
+  .hero {
+    margin-top: 30px;
+    grid-template-columns: 1fr;
+  }
+  .text-presentation {
+    justify-items: center;
+  }
+  #hero-img {
+    display: none;
+  }
+  .text-presentation {
+    width: 100%;
+    text-align: center;
+  }
+  .hero-buttons {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (width < 834px) {
+  .nav-links,
+  #nav-button {
+    display: none;
+  }
+  #menu-button {
+    display: flex;
+    max-height: 1.5em;
+  }
+}
+
+@media (width < 800px) {
+  .stats-section,
+  .block-container,
+  .card-container {
+    grid-template-columns: 1fr;
+    gap: var(--grid-gutter);
+  }
+  #students-nb,
+  #promotion-nb,
+  #congrats-stat {
+    box-sizing: border-box;
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+  }
+}
